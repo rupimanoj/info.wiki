@@ -87,4 +87,10 @@ Model based Collaborative Filtering Algorithms:
 * Latent no of factors..
 * SVD using stochastic gradient descent or any iterative optimization problem
 * User factor vector..Item factor vector
-* 
+* low-rank approximate factorizations
+* Matrix decomposition  is  a powerful technique to find the hidden structure behind the data. SVD, PCA, NMF,etc.,are popular decomposition models
+* LOW RANK APPROXIMATE FACTORIZATION
+* LEAST SQUARE MATRIX FACTORIZATION
+* SVD
+* Non negative matrix factorization
+
