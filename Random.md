@@ -1,0 +1,1 @@
+* When you do, only hire people that you would be willing to spend significant time with (would you be willing to spend six hours stuck in an airport with this person?
