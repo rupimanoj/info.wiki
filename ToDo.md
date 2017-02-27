@@ -1,9 +1,9 @@
 * WATCH AND PRACTICE GIT VIDEO
-* Home Automation : 
+* Home Automation : - Done
 
-TSOP receiver,
-driver circuit,
-Android circuit 
+TSOP receiver, - Done
+driver circuit, - Done
+Android circuit  - Done
 
 Weather station : 
 DTH11 sensor calibration
@@ -15,8 +15,9 @@ Positional encoders
 LCD output for debugging
 Robotic arm design to lift objects
 
-* Floodfill algorithm
-* lift algorithm
+* Floodfill algorithm - Done
+* lift algorithm - Done
+
 * Little bit about UART and CAN
 * sensors you know
 
