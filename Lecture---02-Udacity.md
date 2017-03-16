@@ -26,7 +26,7 @@
 
 * rand,randn,randi
 
-* hist in matlab returns center of bins and corresponding count...[x n] = hist(vector/matrix,linspace())
+* hist in matlab returns count and corresponding center of bins...[n x] = hist(vector/matrix,linspace())
 
 * min as black and max as white and 0 as grey
 
