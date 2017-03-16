@@ -127,3 +127,20 @@
 * Median filter is edge preserving..
 
 * imnoise,medfilt2,imnoise(img,'salt & pepper',0.02)
+
+# L4 - Filters - representation as images
+
+* Normalized Correlation -  Standard deviation to 1 for filter, also scale the image patch SD to 1
+* 1D correlation => highest value when filter matches during correlation
+* intuitive explanation => negative*negative, positive*positive always positive this makes it maximum
+* imshowpair(1,2,'montage')
+* normxcorr2()
+* figure surf(c) shading flat
+* normxcorr2(template, source)
+* template matching is normalization correlation
+* check ind2sub function in matlab
+* find(c == M(:))
+* Template matching not suitable for house detection,crack detection face detection
+* Template matching can be meaningful if scale orientation and general appearance is right
+* Non identical template matching..two different cars
+* Template matching as filtering approach
