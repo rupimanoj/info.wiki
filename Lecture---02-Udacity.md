@@ -40,4 +40,90 @@
 
 * the magnitude of noise compared to the range of the image
 
-* 
+# L2 - Image filtering
+
+* Filtering the noise
+
+* Moving average..how it acts as filter
+
+* Asumptions about moving average on picture and Noise...Real value of pixel is similar to values nearby..The noise added to each pixel is done independently where average may tend to zero...
+
+* Weighted moving average works better..The more near by you are the more contribution you have
+
+* odd sized set of weights for weighted moving average..odd and symmetric
+
+* correlation filtering -- and equation
+
+* cross- corelation..Non-uniform....Kernel matrix different from ML one
+
+* What makes a good kernel?
+
+* Guassian filter...4,2,1..circularly symmetric guassian function
+
+* 1/(2*pi*sigma_square) E(-(X_square + Y_square)/(sigma_square))
+
+* Is filter operation a by b same as b by a
+
+* sigma in noise and sigma in filter as parameter.higher sigma in noise higher disturbance..higher sigma in filtereing more smoothing
+
+# L3 - Linearity and Convolution
+
+* Linear operator f(x+y) = f(x) + f(y) and f(aX) = a f(x)..a is constant
+
+* Impulse function...small little signal whose are under it is 1...0 width and infinite height at limit
+
+* Black box..if I put in impulse to black bos we get impulse response..
+
+* If I know impulse response is known...any sequence of pulse is added as shifted and scaled impulses..add those responses
+
+* flipping up and down and left and right with 2d image impulse function and any filter
+
+* linearlly seperable filters??
+
+* cross-corelation vs convolution
+
+* G[i,j] = over u,v varies from -k to k sum H[u,v].F[i-u,i-v]..cross corelation i+u,i+v..Cross corelation vs convolution
+
+* Cross corelation vs convolution only matters when we have assymetric filter
+
+* properties of convolution...Shift Invariant
+
+* Convolution linear operation and shift invariant..
+
+* Commutative, Associative, Identity
+
+* Differentiation derivative of (f conv g) = (derivative f) conv g..bcos derivative is linear operator?? it just involves subtraction and multiplication
+
+* shift invariance..operator behaves everyware same way..up and down I have same pixels results hsould be same
+
+* Computational complexity => N square W square..which is biggish..
+
+* Linearly seperable kernel..comes down to 2W Nsquare
+
+* Division is linear operator
+
+* Perspective projection...there it is not a linear operator..??
+
+* Boundary issues:full,inside,safe solving methods..
+
+* Clip filter,wrap around,copy edge,reflect across edge 0,'circular','replicate','symetric' in matlab imfilter(image,filter,this_method)
+
+* the reflection method avoids introducing possibly hard boundary??hard to see the edge..
+
+* sharpening filter..2 times impulse minus uniformed guassian..why?..Accentuates differences with local average
+
+* UnSharp Mask Story...
+
+* Understranding negative filmss..
+
+* gauissan circular filter works for guassian noise
+
+* for non-gaussian salt and pepper noise..what do you use?...
+
+* What is median filter?..why it si non linear filter?
+
+* what is a linear filter and non linear filter?
+
+* Median filter is edge preserving..
+
+* imnoise,medfilt2,imnoise(img,'salt & pepper',0.02)
