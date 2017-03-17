@@ -71,3 +71,57 @@
 * Vertical Lift Aircraft
 * On Road Delivery System
 * What is the real application you want to solve....Elon musk Auto Pilot on risk taking..Protecting young innovators and risk taking..
+
+L3 - Automated Driving Pannel
+
+* CVRR -UCSD
+* CMU - 
+* Takeo Kannede
+* Robotics is where AI meets the physical world
+* Intelligence has to sense the physical worls and act on it
+* Don't neglect hte physical world for sensing it and acting on it
+* A round table discussion Takeo...Consistent themes
+* 3D sensing at image frame rate..APSCAN
+* Advanced Sensors for difficult weathe conditions
+* Seeing in the rain--professor project
+* Data and Connected Vehicles importance..
+* Seeing through the corner..short time horizon and long time horizon..traffic pattern
+* CMU project..slef drive
+* one point to do with people....modelling people behaviour
+* NXP semiconductor person point..how do you build the system that is safe...fundemental practical perspective..1.3 million people die in car related accidents..we have opportunity to solve that..
+* Fundemental assumption in saftey of the car..what if you take driver out of the equation..how electronic shut downs are handled..
+* How do we enable that in practical sense??
+* Car can drive itself..human need to monitor it..that is the state of the art..
+* mechanical scanning lasers to solid state LIDARS
+* User shoulkd understand the beeps in level3...mistakes happen
+* single incident can spoil the entire movement
+* We might get struck in technology advancements.................
+* stop at level 2.5
+* Fleet cars in certain companies..Advanced LIDARs
+* CTO of Toyato...We expect robots to perform better than human
+* We expect autonomous cars to drive in fog..what if you hit children in fog....it will kill company and autonomous movement
+* we expect automomous cars death cases down to zero
+* we need much better sensors
+* sensor fusion and affordable LIDAR's
+* six million dollar man
+* platform much much better than us otherwise it cannot driv eon roads
+* not safe control autonomy cars can say on automated cars
+* They are expensive..................a point??
+* all cars are going to Electric..................?
+* Predicting Castrotrophic events.............
+* how it will behave at traffic lights...?
+* Comment on metrics..how you can say that we improved....metrics for evaluating behaviours...
+* Should I assume detailed maps..not right question..how to use all available information..at different level of mode of operation..for the given mode of operation what is the best possible one
+* I dont want detailed map still I can go for with calculated risk
+*  Sensor fusion and Information fusion
+* for every X miles there is casualty
+* Human behavior related metrics and casulaty related metrics..Put up abar
+* 5G is going to be essential
+* Fleet type of operations impossible without high rate of data network
+* Business understands and pushing ahead the technology
+* I work in robotics because I am optimist :-)
+* Autonomous sooner than we expect but different from what we expected to be
+* Technology sector as back up option
+* Automated robotic taxes in limited areas..say airports
+* what about standars..we are still in research phase from NXP person..standards can accelerate the process..
+* 
