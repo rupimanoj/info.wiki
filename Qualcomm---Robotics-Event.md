@@ -1,3 +1,4 @@
+# *L1 - CMU Professor
 * Professor Takeo kanade:Autonomous Land and Air Robots
 * How Autonomous driving started : DARPA strategic computing - 1984
 * On eof the above program is ALV..Autonomous Land Vehicle..
@@ -39,4 +40,34 @@
 * How to deal with hard weather conditions...the main problem is with sensors..visual sensors in fog..sensors in different weather conditions...
 * There is no sesne in sepperating traditional method..machine learning..mostly ML is about end to end capacbility..
 * Humans were able to explaination..complex things from simple things..We have way to explain on what we do..
-* 
+
+# L2 - Qualcomm - Software research..take cellphone chips and appy to robotics
+
+* How Block Chain Can Be Used
+* Autonomy for UAV's..biggest opportunities and problems..
+* We are making flying smartphones
+* Collect the information meter by meter of landcorps
+* In Disasters, tidal waves, earth quakes
+* Batteries.........can be good opportunity to explore
+* Need a breakthrough in Batteries
+* flying vertically is power hungry
+* horizontal land off becomes control problem
+* What is realistic acceptable solutions and problems?
+* Here is air vehicle application..? with no possibility of failure..?
+* Otherwise it is difficulty to accept by society..
+* Counter point is Crop Monitoring
+* Example of Japan Paddy Fields..Field is Small
+* YOU CANT COMPARE DRIVING WITH AERIAL VEHICLES
+* Precision Agriculture
+* Targeted Spraying
+* Acceptable risk of drones...??
+* Post Disasters
+* Positional awareness and pattern tracking
+* Collaboration between drones..power hungry use cases
+* Swarming attached to Human Experts
+* Bridge Inspection
+* Using the drone as ultimate camera platform ..to put the camera anywhere safe
+* military..rotor blades
+* Vertical Lift Aircraft
+* On Road Delivery System
+* What is the real application you want to solve....Elon musk Auto Pilot on risk taking..Protecting young innovators and risk taking..
