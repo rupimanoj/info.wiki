@@ -172,5 +172,18 @@ discontinuty..reflected color difference
 * smooth then find edge
 * derivative therom of convolution..apply derivative on blurred filter and convolve with f..derivative gives edge finding operation..as derivative of kernel can be very less computational
 * what if we apply second derivative of Gaussian..if second order derivative is zero..
-* 
- 
+
+# L6 - Derivative in 2D
+
+* derivative of 2D guassian and covolve it with image..to detect edges..Why it is encouraged to use it in this way.
+* Apart from computational benefit from above one we also have smoothed derivative operator is computed once and you have it to use repeatedly.
+* with small sigma we will get detailed edges..small sigma finer features will be detected
+* smoothed derivative -> thresholding -> thinning ->Connecting unconnected parts...Edge extractor
+* Canny Edge Operator
+* Linking and thresholding -> Hysterisis
+* High threshold to extract edges and low threshold to connect??
+* Canny Edge Operator...
+Step1 : Filter image with derivative of Gaussian
+Step2 : Find magnitude and Orientation of Gradient
+Step3 : Non-maximum Supression => Thin multi pixel wide ridges down to single pixel width..
+Step4 : Linking and thresholding..Define two thresholds:low and high..Use the high threshold to start edge curves and the low threshold to continue them..???What do we mean by this..?
