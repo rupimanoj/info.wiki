@@ -144,3 +144,33 @@
 * Template matching can be meaningful if scale orientation and general appearance is right
 * Non identical template matching..two different cars
 * Template matching as filtering approach
+
+# 2A-L5 Edge detection:Gradients
+
+* Edges seem to be important..They convey lot of information
+* Origin of edges: Suface normal discontinuty,depth discontinuty,illumination discontinuty,surface text illumination 
+discontinuty..reflected color difference
+* Steep changes somewhere in the image
+* Neighbourhood size,how to detect change
+* An edge is the place of rapid change on the image intensity function
+* Apply appropirate filter..WHAT IS THAT FILTER?
+* Differential operators, and threshold it
+* Gradient function in multivariate class
+* do f/do x,do f/do y ...
+* The gradient points in the direction of most rapid increase in intensity..
+* the gradient direction tan inverse y by x
+* discrete gradients: Finite differences..digital computation
+* dicrete gradients along X and Y -1 1 couln vector or row vector..there is no middle pixel
+* -1/2 0 +1/2 where middle pixel is available
+* Sobel operator: -1 0 1;-2 0 2;-1 0 1;;;;;along x 1 0 -1;2 0 -2;1 0 -1;along y..scale factor by 8..here y is going up
+* original image-> gradient image-> thresholded gradient magnitude..
+* Sobel,prewitt,Roberts fspecial('sobel')
+* imfilter by default do correlation
+* why assuming [1 0] makes better
+* in the presence of noise it is difficult to find edge image
+* How to handle noise..filter..smoothing kernel
+* smooth then find edge
+* derivative therom of convolution..apply derivative on blurred filter and convolve with f..derivative gives edge finding operation..as derivative of kernel can be very less computational
+* what if we apply second derivative of Gaussian..if second order derivative is zero..
+* 
+ 
