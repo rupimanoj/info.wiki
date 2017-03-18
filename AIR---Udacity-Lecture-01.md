@@ -60,4 +60,9 @@
 * p(y/x)p(y/notx) are same will p(y) depends on other variable p(z)????
 * roll,pitch and yaw??
 * In sense step we are normalizing but in move update step we are not normalizing..why??
-*
+* Monte Carlo robotic localization..Histogram filter
+* localization assumes map is already available
+* how to handle the snow case??
+* Understand and jump into research community
+* Localization on hand held phone
+* 
