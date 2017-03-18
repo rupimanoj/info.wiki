@@ -56,4 +56,7 @@
 * Localization, Markov localization, probability, Bayes rule and total probability
 * All above combined how can be turned into filters
 * Probabilistic methods as filters...
-
+* Histogram filters
+* p(y/x)p(y/notx) are same will p(y) depends on other variable p(z)????
+* roll,pitch and yaw??
+* 
