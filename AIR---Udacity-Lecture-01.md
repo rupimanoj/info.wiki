@@ -27,4 +27,15 @@
 >         overShootFactor =       p [(i - 1 - U) % len(p)] * pOvershoot
 >         q.append(exactFactor + underShootFactor + overShootFactor)
 >     return q
+* Limit distribution in uncertain motion...As the robot continues to get more and more uncertain about where it is , eventually it will reach the state of maximal uncertainity: The uniform distribution..Thats why oddometry data alone is not enough
+* Every time we move we loose information with motion uncertainity
+* limit p(x3) p(x2)  p(x4)  of p(x4) in limit condition..rewrite and check it
+* For measurment sensors remove I should know the world..very important point to understand
+* in case study for 1000 motions itself uniform distribution occured..0.1 0.8 0.1
+* What about sense and move..till now we made sense and move as independent operations
+* Sense and move cycle.........
+* move looses information..sense gains information
+* Measure of information..Entropy..measure of information distribution has
+* we are loosing and gaining information movement and sensing respectively
+* Where chicken and egg problem coming here..is it really coming..think a bit about these..understand pHit and PmISS carefully
 * 
