@@ -18,7 +18,7 @@
 * overshoot motion undershoot motion and exact motion
 * convolution case in above scenario
 * Theorem of total probability and convolution
-* > def move(p, U):
+> def move(p, U):
 >     q = []
 >     for i in range(len(p)):
 >         exactFactor     =       p[(i -U) % len(p)] * pExact 
