@@ -59,4 +59,5 @@
 * Histogram filters..Exponential dependency on memory..think about it
 * p(y/x)p(y/notx) are same will p(y) depends on other variable p(z)????
 * roll,pitch and yaw??
-* 
+* In sense step we are normalizing but in move update step we are not normalizing..why??
+*
