@@ -21,6 +21,7 @@
 * > def move(p, U):
 >     q = []
 >     for i in range(len(p)):
+>          ##A sense of convolution can be found in code
 >         exactFactor     =       p[(i -U) % len(p)] * pExact 
 >         underShootFactor =      p[(i + 1 - U) % len(p)] * pUndershoot 
 >         overShootFactor =       p [(i - 1 - U) % len(p)] * pOvershoot
