@@ -39,3 +39,21 @@
 * we are loosing and gaining information movement and sensing respectively
 * Where chicken and egg problem coming here..is it really coming..think a bit about these..understand pHit and PmISS carefully
 * [senseAndMove.py](https://github.com/rupimanoj/info/blob/master/senseAndMove.py)
+* Localizing the Google's self driving car--Core of it
+* Belief function..each cell is probability
+* Sense = product followed by normalization
+* Motion as convolution operation..Belief Sense Motion
+* Baye's rule and measurments
+* X =grid cell Z = Measurment
+* P(Xi/Z) = p(Z/xi)p(Xi)/p(Z)..first one is measurement probability..denominatior is normalization function
+* Co relate above equations each component
+* Cancer example Bayes rule
+* Total probability -- In motion example..with time as parameter t and t-1 on paper ..sum with prior probabilities and given overshoot and undershoot conditions
+* p(a) = sum of p(a/b)p(b)..how it is called as convolution
+* fair and load coin example and problem statement
+* Observation jump to bayes rule
+* normalized and non normalized probability component in baye's rule
+* Localization, Markov localization, probability, Bayes rule and total probability
+* All above combined how can be turned into filters
+* Probabilistic methods as filters...
+
