@@ -38,4 +38,4 @@
 * Measure of information..Entropy..measure of information distribution has
 * we are loosing and gaining information movement and sensing respectively
 * Where chicken and egg problem coming here..is it really coming..think a bit about these..understand pHit and PmISS carefully
-* 
+* [senseAndMove.py](https://github.com/rupimanoj/info/blob/master/senseAndMove.py)
