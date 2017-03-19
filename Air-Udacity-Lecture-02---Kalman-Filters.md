@@ -51,3 +51,5 @@
 * correspondence problem - in velocity estimation multiple cars..should know which one each car is
 * Estimating the velocity..tremendous feat..check on it
 * Final state estimation algorithm -> Particle filers
+* why we are multiplying and what we are multiplying in kalman filters measurement update
+* 
