@@ -42,3 +42,6 @@
 * Robot vehicle model, sensors relating it to map available,additional sensors such as GPS
 * Planning A* Search algorithm..How to navigate
 * Do a simulation based on no of particels..Vary particles form 1 to n..What are your insights?
+* Will no of particles matter..if yes what is the safe limit
+* What is the computational impact from no of particles
+* 
