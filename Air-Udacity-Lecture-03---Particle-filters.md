@@ -44,4 +44,15 @@
 * Do a simulation based on no of particels..Vary particles form 1 to n..What are your insights?
 * Will no of particles matter..if yes what is the safe limit
 * What is the computational impact from no of particles
-* 
+* Bicycle model..steering angle alpha..body length L..d distance travelled
+* beta = (d/L)tan(alpha)
+* radius of curvature R= d/beta
+* CX = X - sin(theta).R ..theta vehicle orientation
+* CY = Y + cos(theta).R
+* Xnew = CX + sin(theta + Beta).R
+* Ynew = CY - cos(theta + Beta).R
+* theta-New = (theta+beta) mod 2*pi
+* for small beta < 0.001 we can approximate to following
+* Xnew = X + d.cos(theta)
+*Ynew = Y + d.sin(theta)
+* ThetaNew = (theta + Beta) mod 2*pi
