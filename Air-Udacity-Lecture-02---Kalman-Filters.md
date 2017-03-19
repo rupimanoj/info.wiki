@@ -33,4 +33,17 @@
 * Two dimensions and kalmna filter in it
 * kalman filter able to predict velocity by observing position..why this insight is very important..?
 * High Dimensional Gaussian -- Multivariate Gaussians
+* mean vector along each dimension and covariance matrix of DXD..forget the formula
+* Contour lines of multivariate gaussian
+* large uncertainity in one dimension and small in other dimension example..
+* correlation between position and velocity in kalman
+* Understand countour lines and corelation depiction
+* highly uncertain velocity and given initial position..
+* two narrow countour curves and depecting the correlation
+* position is observable..but velocity can be depicted and infer
+* x new = x old + Velocity..propagate constraints..
+* KALMAN FILTER..sTATES..ARE SEPERATED into observable and hidden
+* observable and hidden interact..subsequent observations should give information about hidden variables
+* x new = [1 1;1 0][X;V]..F matrix
+* Z = [1 0][X;V]..H matrix
 * 
