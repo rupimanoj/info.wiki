@@ -51,5 +51,20 @@
 * correspondence problem - in velocity estimation multiple cars..should know which one each car is
 * Estimating the velocity..tremendous feat..check on it
 * Final state estimation algorithm -> Particle filers
-* why we are multiplying and what we are multiplying in kalman filters measurement update
+* why we are multiplying and what we are multiplying in kalman filters measurement update..Because it is baye's rule? p(x/z) = p(z/x) multiplied by priori probability p(x)
+* in the limit gaussian goes to zero
+* Heavy tail Gaussian..not possible with 2 parameters and area diverges with infinity as limits
+* Intutively why it is called as prediction step...because we are predicting next step with predicted hidden state parameter velocity
+* velocity is assumed constant..what is impact of it???
+* projection 4 dimension to 2 dimesnion...as velocity is not measured
+* final co variance matrix is not determined by measurements....whyyyyyyyyyyyyyy?
+* next state function, measurement function as projection function, measurement uncertainity function,initial uncertainity function
+* linear combination and matricess..they keep coming back..
+* the goal of the H matrix to get the measurment state variables from all the state variables
+* U matrix apart from Velocity factor...U can give you choice such as acceleration
+* off -diagonal elements are about corelation
+* conditional independence...??noise measurement metrix
+* LIDAR AND RADAR why??sensor fusion
+* stanley and juno comparisions
+* steering came long way..with control techniques..PID in google automic cars
 * 
