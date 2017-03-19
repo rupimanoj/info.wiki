@@ -56,3 +56,8 @@
 * Xnew = X + d.cos(theta)
 *Ynew = Y + d.sin(theta)
 * ThetaNew = (theta + Beta) mod 2*pi
+* atan2(Deltay,deltax)
+* Sense noise where bearing noise need to be optional parameter..why forward path and computing probability distributions of particle..
+* switching filters.....
+* Rao black wellised filter
+* 
