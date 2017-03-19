@@ -46,4 +46,8 @@
 * observable and hidden interact..subsequent observations should give information about hidden variables
 * x new = [1 1;1 0][X;V]..F matrix
 * Z = [1 0][X;V]..H matrix
-* 
+* Kalman filters used for tracking other vehicles
+* how hidden variables are calculated..that is very important...?
+* correspondence problem - in velocity estimation multiple cars..should know which one each car is
+* Estimating the velocity..tremendous feat..check on it
+* Final state estimation algorithm -> Particle filers
