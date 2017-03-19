@@ -13,4 +13,4 @@
 > * We can measure something, related to what we want to know
 > * we know something about the relationship between the measurement and what we want to know
 > * The particle filter is a technique to systematically handle such situations.
-* 
+* Flight example where we know the height from the ground and the map is there which can give relationship between height and distance.
