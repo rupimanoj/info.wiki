@@ -7,3 +7,10 @@
 * key advantage has been they are easy to implement
 * check intutitve understanding of particle filter
 * [link] (https://www.youtube.com/watch?v=aUkBa1zMKv4)
+* particle filter explaination..
+* particle filter can be used in below scenario
+> There is something we want to know
+> We can measure something, related to what we want to know
+> we know something about the relationship between the measurement and what we want to know
+> Th eparticle filter is a technique to systematically handle such situations.
+* 
