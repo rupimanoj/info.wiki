@@ -14,3 +14,9 @@
 > * we know something about the relationship between the measurement and what we want to know
 > * The particle filter is a technique to systematically handle such situations.
 * Flight example where we know the height from the ground and the map is there which can give relationship between height and distance.
+* when height is constant over sea how particles getting diverged.
+* Steps involved in brief way
+> * Update the particle weights based on the measurements
+> * Re sample with respect to the weights
+> * Propagate the particles in time using a model
+* Check Fredrik Gustafsson ..Particle Filter Theory and Practice with Positioning Applications
