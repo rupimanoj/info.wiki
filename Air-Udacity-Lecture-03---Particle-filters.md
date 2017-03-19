@@ -41,3 +41,4 @@
 * In particle filters analogy to measuremenmt update where Bayes rule is applied and motion update where total probability is applied.
 * Robot vehicle model, sensors relating it to map available,additional sensors such as GPS
 * Planning A* Search algorithm..How to navigate
+* Do a simulation based on no of particels..Vary particles form 1 to n..What are your insights?
