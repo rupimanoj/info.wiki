@@ -9,4 +9,5 @@
 * In a world without obstaclesss. can be heuristic function..in reality it is underestimate..it does not have to be accurate
 * h(x,y) <= distance to goal from (x,y)
 * Heuristics based on pre notion of the map and caching the result
+* A start in DRAPA challenge and parking slot...path planning
 * 
