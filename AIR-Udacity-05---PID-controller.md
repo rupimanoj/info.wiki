@@ -9,3 +9,14 @@
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 <br/><br/>
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+* snoothing algorithm
+* (X i - Y i ) square minimum + (Y i - Y i+1) square minimum
+* If you minimize only first one you will get original path and if you minimize only second one you will get no path
+* Two criteria are in conflict with each other
+* Introduce a weight factor between two terms and play between degree of smoothness required and the amount of original path to be retained
+* Path smoothing assignment
+
+* why it is straight line..if initial and end points may not be altered and data_eight parameter is set to zer
+* 
