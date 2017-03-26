@@ -18,5 +18,5 @@
 * Introduce a weight factor between two terms and play between degree of smoothness required and the amount of original path to be retained
 * Path smoothing assignment
 
-* why it is straight line..if initial and end points may not be altered and data_eight parameter is set to zer
+* why it is straight line..if initial and end points may not be altered and data_weight parameter is set to zer
 * 
