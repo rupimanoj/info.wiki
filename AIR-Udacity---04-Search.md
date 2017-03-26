@@ -10,4 +10,16 @@
 * h(x,y) <= distance to goal from (x,y)
 * Heuristics based on pre notion of the map and caching the result
 * A start in DRAPA challenge and parking slot...path planning
-* 
+* Dynamic programming:
+* Dynamic programming for best path from everywhere
+* People behind you honk horns..reality is stochastic...world is stochastic..stupid truck did not let you in
+* Dynamic programming gives you plan for every position
+* Each grid has label called policy..policy tells you what action to take
+* Value function for each grid
+* take optimal neighbour + cost
+* min(x,y) among neighbours + 1
+* is flood fill algorithm is same as dynamic programming
+* what is different from dynamic programming to normal stack based programming..In dynamic programming method we are looping a lot is that required??
+* check if there is any need to update already updated value in flood fill algorithm than you will understand the problem better
+* three dimensional programming for motion planning
+* Check research papers on motion planning
