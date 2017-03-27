@@ -19,4 +19,29 @@
 * Path smoothing assignment
 
 * why it is straight line..if initial and end points may not be altered and data_weight parameter is set to zer
+* What if smooth curve propels you to hit obstacle..you can use dynamic programming where stochastics are involved and helps you to stay away from obstacle
+* PID control---> 
+* putting steering wheel in reference to cross track error..P controller Proportional controller..why it overshoots? and called marginally stable
+* Implement a P controller...
+* Implement a PD controller..not just parallel to cross track error but also rate of change of cross track error...
+* PD..proportional to param 1 and differential proportional to param 2
+* Systematic bias..:::::  Understand it and its effect on P controller and PD controller..because initial wheel direction matters compared to steering angle
+* There comes PID....PID..proportional Integral differential..how to decide the weight of parameters..with integrator there is chance to overshoot and with differentiatot there is no chance to overroot is that right..justify?
+* How can we find good control gains??? TWIDDLE algorithm..Coordinate Ascent
+* Implement a twiddle that minimizes corss track error
+* Twiddle algorithm
+* why not remember direction of change also in twiddle algorithm...?
+* Twiddle algorithm can be used for any parameter optimization..given you were able to figure out average error function...?
+* Integrator controller is required only when there is constant systembias..It is not required if there is no constant bias.....?
+* Smoothing and controller algorithms
+* Smoothing..discrete path to smooth path
+* Controller..how to steer this smooth path
+* You have a robot and map..Apply a planner,smoother and controller in step wise manner
+* what happens if each of parameters are zero in PID controller...
+* Size of oscillation keep on oncreasing when Differentiator parameter term is zero
+* If proportional parameter is zero why it goes away from target initially...?
+* smoothing stochastic in combination..when obstacles come into picture..
+* Constrained smoothing..what if I fix non corner points for smoothness
+* a_c - 2b won't fix this issue...?in constrained points
+* cyclic path smoothing..last point connects to first point smoothly
 * 
