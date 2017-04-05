@@ -44,4 +44,7 @@
 * Constrained smoothing..what if I fix non corner points for smoothness
 * a_c - 2b won't fix this issue...?in constrained points
 * cyclic path smoothing..last point connects to first point smoothly
+* In Assignment why cyclic path smoothing is always moving inwards if corner points are not fixed?
+* Understand or review the math behind smooth circular policy with corners constrained.. 2 *(i+1 and i-1) - (i+2 and i-2) - i
+
 * 
