@@ -49,4 +49,15 @@
 
 * In gradient descent while forming error function should it be xi - yi square or yi - xi square.as we are differentiating with yi the sign matters? Or is it that irrespective of sign in long term error converges to minimum function..?
 
+* What is the twiddle method?
+* Parameter search and parameter optimization....?
+* Local minima and twiddle are related..Ridges/grid search/particle filters and randomized search
+* What if new path runs into obstacles in smoothing techniques..actual smoothing techniques are advanced..
+* What happens if error is equalto y is equal to 2 in someway in between
+* Lateral acceleration during curvature depending on the speed..How to put limit on lateral acceleration
+* Selection of speed..we talked only about steering control mechanisms..In general every car in front of you put limit son speed..all these constrains were not considered
+* co related parameters..dynamically
+* MANY WAYS TO IMPROVE OVER TWIDDLE.....how to handle time lag management..predictive controller
+* the better your model the more accurate your control
+* Body configuration based on how much weight you are lifting
 * 
