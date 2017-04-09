@@ -47,4 +47,6 @@
 * In Assignment why cyclic path smoothing is always moving inwards if corner points are not fixed?
 * Understand or review the math behind smooth circular policy with corners constrained.. 2 *(i+1 and i-1) - (i+2 and i-2) - i
 
+* In gradient descent while forming error function should it be xi - yi square or yi - xi square.as we are differentiating with yi the sign matters? Or is it that irrespective of sign in long term error converges to minimum function..?
+
 * 
